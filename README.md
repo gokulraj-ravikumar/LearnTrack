@@ -1,6 +1,6 @@
 # LearnTrack - Student & Course Management System
 
-## Project Description
+## Project Description 
 LearnTrack is a console-based application designed to manage the core aspects of an educational institution. It allows administrators to manage Students, Courses, and Enrollments through a menu-driven interface. The project demonstrates core Java fundamentals including OOP principles, Collections, and Exception Handling.
 
 ## How to Compile and Run
